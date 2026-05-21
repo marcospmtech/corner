@@ -33,6 +33,7 @@ Designed with a clean, distraction-free interface and full dark/light theme supp
 # 💠 Preview
 <div align='center'>
     <img src='assets/preview/preview.gif'>
+    <img src='assets/preview/preview_2.gif'>
 </div>
 
 # 💠 Features
@@ -58,7 +59,6 @@ Open the [demo link](https://marcospmtech.github.io/corner)
 - Muay Thai
 - Boxing
 - Karate
-- Krav Maga
 
 # 💠 Technologies
 - HTML5
@@ -66,14 +66,14 @@ Open the [demo link](https://marcospmtech.github.io/corner)
 - JavaScript
 - Adobe Illustrator
 - Web Audio API
-- LocalStorage API (coming soon)
+- LocalStorage API
 - Git & GitHub
 
 # 💠 License
 This project is licensed under the MIT License — see the [LICENSE](LICENSE) file for details.
 
 # 💠 Author
-### Marcos P. Mnea
+### Marcos P. Monea
 
 - [GitHub](https://github.com/marcospmtech)
 - [LinkedIn](https://linkedin.com/in/marcostech)
