@@ -1,0 +1,238 @@
+{
+  "name": "Corner",
+  "version": "1.0.0",
+  "themes": {
+    "light": {
+      "name": "Corner White",
+      "colors": {
+        "background": {
+          "primary": "#FFFFFF",
+          "secondary": "#F5F5F5",
+          "tertiary": "#EBEBEB"
+        },
+        "foreground": {
+          "primary": "#0A0A0A",
+          "secondary": "#3D3D3D",
+          "muted": "#9A9A9A",
+          "disabled": "#C4C4C4"
+        },
+        "accent": {
+          "primary": "#C8102E",
+          "hover": "#A50D26",
+          "muted": "#F5D0D6"
+        },
+        "border": {
+          "default": "#E0E0E0",
+          "strong": "#0A0A0A",
+          "muted": "#F0F0F0"
+        },
+        "timer": {
+          "ring": "#0A0A0A",
+          "track": "#EBEBEB",
+          "text": "#0A0A0A",
+          "rest": "#C8102E"
+        },
+        "round": {
+          "active": "#0A0A0A",
+          "inactive": "#E0E0E0",
+          "completed": "#C8102E"
+        },
+        "button": {
+          "primary": {
+            "background": "#0A0A0A",
+            "foreground": "#FFFFFF",
+            "hover": "#3D3D3D"
+          },
+          "secondary": {
+            "background": "#F5F5F5",
+            "foreground": "#0A0A0A",
+            "hover": "#EBEBEB"
+          },
+          "danger": {
+            "background": "#C8102E",
+            "foreground": "#FFFFFF",
+            "hover": "#A50D26"
+          }
+        },
+        "status": {
+          "fight": "#0A0A0A",
+          "rest": "#C8102E",
+          "finished": "#9A9A9A"
+        }
+      },
+      "typography": {
+        "fontFamily": {
+          "display": "'Bebas Neue', sans-serif",
+          "body": "'DM Sans', sans-serif",
+          "mono": "'DM Mono', monospace"
+        },
+        "fontSize": {
+          "timer": "96px",
+          "roundLabel": "14px",
+          "roundNumber": "48px",
+          "body": "16px",
+          "small": "12px",
+          "caption": "10px"
+        },
+        "fontWeight": {
+          "regular": 400,
+          "medium": 500,
+          "bold": 700
+        },
+        "letterSpacing": {
+          "tight": "-0.02em",
+          "normal": "0em",
+          "wide": "0.08em",
+          "wider": "0.16em"
+        }
+      },
+      "spacing": {
+        "xs": "4px",
+        "sm": "8px",
+        "md": "16px",
+        "lg": "24px",
+        "xl": "40px",
+        "xxl": "64px"
+      },
+      "radius": {
+        "none": "0px",
+        "sm": "4px",
+        "md": "8px",
+        "full": "9999px"
+      },
+      "shadow": {
+        "none": "none",
+        "sm": "0 1px 3px rgba(0,0,0,0.08)",
+        "md": "0 4px 12px rgba(0,0,0,0.10)",
+        "strong": "0 8px 32px rgba(0,0,0,0.14)"
+      },
+      "animation": {
+        "duration": {
+          "fast": "120ms",
+          "normal": "240ms",
+          "slow": "480ms"
+        },
+        "easing": {
+          "default": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "spring": "cubic-bezier(0.34, 1.56, 0.64, 1)"
+        }
+      }
+    },
+    "dark": {
+      "name": "Corner Black",
+      "colors": {
+        "background": {
+          "primary": "#0A0A0A",
+          "secondary": "#141414",
+          "tertiary": "#1F1F1F"
+        },
+        "foreground": {
+          "primary": "#F5F5F5",
+          "secondary": "#C4C4C4",
+          "muted": "#6B6B6B",
+          "disabled": "#3D3D3D"
+        },
+        "accent": {
+          "primary": "#C8102E",
+          "hover": "#E8132F",
+          "muted": "#3D0610"
+        },
+        "border": {
+          "default": "#2A2A2A",
+          "strong": "#F5F5F5",
+          "muted": "#1A1A1A"
+        },
+        "timer": {
+          "ring": "#F5F5F5",
+          "track": "#1F1F1F",
+          "text": "#F5F5F5",
+          "rest": "#C8102E"
+        },
+        "round": {
+          "active": "#F5F5F5",
+          "inactive": "#2A2A2A",
+          "completed": "#C8102E"
+        },
+        "button": {
+          "primary": {
+            "background": "#F5F5F5",
+            "foreground": "#0A0A0A",
+            "hover": "#FFFFFF"
+          },
+          "secondary": {
+            "background": "#1F1F1F",
+            "foreground": "#F5F5F5",
+            "hover": "#2A2A2A"
+          },
+          "danger": {
+            "background": "#C8102E",
+            "foreground": "#FFFFFF",
+            "hover": "#E8132F"
+          }
+        },
+        "status": {
+          "fight": "#F5F5F5",
+          "rest": "#C8102E",
+          "finished": "#6B6B6B"
+        }
+      },
+      "typography": {
+        "fontFamily": {
+          "display": "'Bebas Neue', sans-serif",
+          "body": "'DM Sans', sans-serif",
+          "mono": "'DM Mono', monospace"
+        },
+        "fontSize": {
+          "timer": "96px",
+          "roundLabel": "14px",
+          "roundNumber": "48px",
+          "body": "16px",
+          "small": "12px",
+          "caption": "10px"
+        },
+        "fontWeight": {
+          "regular": 400,
+          "medium": 500,
+          "bold": 700
+        },
+        "letterSpacing": {
+          "tight": "-0.02em",
+          "normal": "0em",
+          "wide": "0.08em",
+          "wider": "0.16em"
+        }
+      },
+      "spacing": {
+        "xs": "4px",
+        "sm": "8px",
+        "md": "16px",
+        "lg": "24px",
+        "xl": "40px",
+        "xxl": "64px"
+      },
+      "radius": {
+        "none": "0px",
+        "sm": "4px",
+        "md": "8px",
+        "full": "9999px"
+      },
+      "shadow": {
+        "none": "none",
+        "sm": "0 1px 3px rgba(0,0,0,0.40)",
+        "md": "0 4px 12px rgba(0,0,0,0.50)",
+        "strong": "0 8px 32px rgba(0,0,0,0.60)"
+      },
+      "animation": {
+        "duration": {
+          "fast": "120ms",
+          "normal": "240ms",
+          "slow": "480ms"
+        },
+        "easing": {
+          "default": "cubic-bezier(0.4, 0, 0.2, 1)",
+          "spring": "cubic-bezier(0.34, 1.56, 0.64, 1)"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,155 @@
+    <!DOCTYPE html>
+    <html lang="pt-BR">
+
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Corner - Boxe Timer</title>
+
+        <link rel="stylesheet" href="style/style.css">
+        <link rel="shortcut icon" href="assets/logo/icon_black.png" type="image/x-icon">
+    </head>
+
+    <body>
+        <header>
+            <img src="assets/logo/wordmark_black.png" alt="Corner - Boxe Timer">
+
+            <button id="theme-toggle" aria-label="Toogle Theme">
+                <svg viewBox="0 0 512 512">
+                    <g transform="translate(0,512) scale(0.1,-0.1)" fill="currentColor">
+                        <path
+                            d="M2495 4946 c-41 -18 -83 -69 -90 -109 -3 -18 -5 -226 -3 -464 3 -418 4 -432 24 -459 39 -53 71 -69 134 -69 63 0 95 16 134 69 21 27 21 38 21 486 0 448 0 459 -21 486 -11 15 -32 37 -46 47 -33 25 -113 32 -153 13z" />
+                        <path
+                            d="M892 4280 c-18 -11 -41 -34 -52 -52 -24 -39 -27 -117 -6 -156 22 -41 617 -630 649 -642 121 -44 236 57 212 188 -6 32 -48 78 -313 345 -169 170 -319 315 -334 323 -39 21 -117 18 -156 -6z" />
+                        <path
+                            d="M4085 4285 c-30 -11 -112 -87 -351 -327 -338 -338 -336 -336 -319 -425 9 -49 69 -109 118 -118 89 -17 87 -18 420 313 170 169 313 316 319 327 71 128 -51 279 -187 230z" />
+                        <path
+                            d="M2375 3664 c-480 -86 -837 -446 -920 -928 -72 -419 121 -862 480 -1103 271 -182 606 -237 925 -152 110 29 301 127 396 203 411 326 540 902 306 1371 -80 161 -213 319 -352 417 -239 169 -555 242 -835 192z m375 -328 c208 -56 368 -170 480 -343 240 -366 133 -862 -237 -1103 -311 -204 -727 -161 -992 101 -161 159 -236 340 -236 569 0 174 36 297 125 433 120 185 307 310 525 353 85 16 257 12 335 -10z" />
+                        <path
+                            d="M255 2706 c-67 -29 -105 -106 -91 -181 9 -47 59 -102 104 -115 25 -8 184 -10 474 -8 423 3 437 4 464 24 53 39 69 71 69 134 0 63 -16 95 -69 134 -27 20 -40 21 -474 23 -356 2 -453 0 -477 -11z" />
+                        <path
+                            d="M3935 2706 c-67 -29 -105 -106 -91 -181 9 -47 59 -102 104 -115 25 -8 184 -10 474 -8 423 3 437 4 464 24 53 39 69 71 69 134 0 63 -16 95 -69 134 -27 20 -40 21 -474 23 -356 2 -453 0 -477 -11z" />
+                        <path
+                            d="M1465 1674 c-37 -18 -621 -598 -641 -636 -20 -37 -18 -107 5 -148 34 -65 125 -97 198 -69 32 12 627 600 649 641 22 42 18 119 -8 158 -44 64 -136 89 -203 54z" />
+                        <path
+                            d="M3512 1673 c-62 -30 -96 -114 -78 -190 8 -31 590 -624 638 -649 15 -8 49 -14 75 -14 90 0 153 63 153 153 0 27 -5 58 -11 70 -16 31 -598 615 -631 633 -36 19 -105 18 -146 -3z" />
+                        <path
+                            d="M2495 1266 c-41 -18 -83 -69 -90 -109 -3 -18 -5 -226 -3 -464 3 -418 4 -432 24 -459 39 -53 71 -69 134 -69 63 0 95 16 134 69 21 27 21 38 21 486 0 448 0 459 -21 486 -11 15 -32 37 -46 47 -33 25 -113 32 -153 13z" />
+                    </g>
+                </svg>
+            </button>
+
+            <div class="menu-wrapper">
+                <button id="menu-toggle">
+                    <svg viewBox="0 0 512 512">
+                        <g transform="translate(0,512) scale(0.1,-0.1)" fill="currentColor" stroke="none">
+                            <path
+                                d="M245 4471 c-90 -22 -173 -90 -215 -176 -34 -69 -35 -198 -2 -265 34 -71 75 -113 144 -151 l63 -34 2325 0 2325 0 51 27 c76 40 107 70 145 140 31 58 34 70 34 148 0 78 -3 90 -34 148 -37 69 -79 109 -151 144 l-45 23 -2305 2 c-1268 0 -2318 -2 -2335 -6z" />
+                            <path
+                                d="M245 2871 c-90 -22 -173 -90 -215 -176 -34 -69 -35 -198 -2 -265 34 -71 75 -113 144 -151 l63 -34 2325 0 2325 0 51 27 c76 40 107 70 145 140 31 58 34 70 34 148 0 78 -3 90 -34 148 -37 69 -79 109 -151 144 l-45 23 -2305 2 c-1268 0 -2318 -2 -2335 -6z" />
+                            <path
+                                d="M245 1271 c-90 -22 -173 -90 -215 -176 -34 -69 -35 -198 -2 -265 34 -71 75 -113 144 -151 l63 -34 2325 0 2325 0 51 27 c76 40 107 70 145 140 31 58 34 70 34 148 0 78 -3 90 -34 148 -37 69 -79 109 -151 144 l-45 23 -2305 2 c-1268 0 -2318 -2 -2335 -6z" />
+                        </g>
+                    </svg>
+                </button>
+
+                <div class="menu-dropdown" id="menu-dropdown">
+                    <a href="#">Jiu-Jitsu</a>
+                    <a href="#">Grappling</a>
+                    <a href="#">Muay Thai</a>
+                    <a href="#">Boxe</a>
+                    <a href="#">Karatê</a>
+                    <a href="#">Krav Maga</a>
+                </div>
+            </div>
+        </header>
+
+
+        <main>
+            <div class="card-grid">
+                <div class="card-prep-time">
+                    <h1>TEMPO DE PREPARAÇÃO</h1>
+                    <time id="prep-time">00:00</time>
+                </div>
+
+                <div class="card-round-time">
+                    <h1>TEMPO POR RODADA</h1>
+                    <time id="round-time">00:00</time>
+                </div>
+
+                <div class="card-rest-time">
+                    <h1>TEMPO DE DESCANSO</h1>
+                    <time id="rest-time">00:00</time>
+                </div>
+
+                <div class="card-total-rounds">
+                    <h1>TOTAL DE RODADAS</h1>
+                    <p id="total-rounds">0</p>
+                </div>
+            </div>
+
+            <div class="bottom-grid">
+                <div class="left-grid">
+                    <div class="input-grid">
+                        <div class="input-group">
+                            <label for="prep-time-input">Tempo de Preparação (segundos)</label>
+                            <input type="number" id="prep-time-input" min="0" value="0">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="round-time-input">Tempo por Rodada (segundos)</label>
+                            <input type="number" id="round-time-input" min="0" value="0">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="rest-time-input">Tempo de Descanso (segundos)</label>
+                            <input type="number" id="rest-time-input" min="0" value="0">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="total-rounds-input">Total de Rodadas</label>
+                            <input type="number" id="total-rounds-input" min="0" value="0">
+                        </div>
+                    </div>
+
+
+                    <div class="preset-grid">
+                        <button id="preset1">Preset 1</button>
+                        <button id="preset2">Preset 2</button>
+                        <button id="preset3">Preset 3</button>
+                        <button id="preset4">Preset 4</button>
+                        <button id="preset5">Preset 5</button>
+                        <button id="preset6">Preset 6</button>
+                    </div>
+                </div>
+
+
+                <div class="button-grid">
+                    <button id="start-button">Iniciar Treino</button>
+                </div>
+            </div>
+        </main>
+
+        <footer>
+            <div class="footer-brand">
+                <img src="assets/logo/primary_logo_black.png" alt="Logo Corner - Boxe Timer">
+                <p>Train Harder. Fight Smarter.</p>
+            </div>
+
+            <p class="footer-copy">© 2026 Corner. Todos os direitos reservados.</p>
+
+            <div class="footer-social">
+                <a href="https://github.com/marcospmtech">GitHub</a>
+                <a href="https://linkedin.com/in/marcostech">LinkedIn</a>
+                <a href="mailto:marcos.monea@yahoo.com">E-mail</a>
+            </div>
+        </footer>
+
+
+        <script src="js/inputs.js"></script>
+        <script src="js/preset.js"></script>
+        <script src="js/timer.js"></script>
+        <script src="js/theme.js"></script>
+        <script src="js/menu.js"></script>
+    </body>
+    </html>
