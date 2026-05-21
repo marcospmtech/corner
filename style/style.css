@@ -38,12 +38,54 @@
     --title: BebasNeue, sans-serif;
     --text: DMSans, sans-serif;
     --footer: DMMono, monospace;
+
+    --base-font-size: 16px;
+    --spacing-xs: 0.5rem;
+    --spacing-sm: 1rem;
+    --spacing-md: 1.5rem;
+    --spacing-lg: 2rem;
+    --spacing-xl: 2.5rem;
+}
+
+[data-theme="dark"] {
+    --bg-primary: #0A0A0A;
+    --bg-secondary: #141414;
+    --bg-tertiary: #1F1F1F;
+    --bg-card: #1F1F1F;
+    --bg-preset-button: #1F1F1F;
+    --bg-start-button: #C8102E;
+    --bg-start-button-hover: #E8132F;
+    --fg-primary: #F5F5F5;
+    --fg-secondary: #C4C4C4;
+    --theme-button: #F5F5F5;
+    --border: #2A2A2A;
+    --shadow: 0 4px 12px rgba(0,0,0,0.50);
+}
+
+[data-theme="dark"] button {
+    color: #F5F5F5;
+}
+
+[data-theme="dark"] .footer-social a {
+    color: #F5F5F5;
+}
+
+[data-theme="dark"] .footer-copy {
+    color: #F5F5F5;
+}
+
+[data-theme="dark"] .footer-brand p {
+    color: #F5F5F5;
 }
 
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
+}
+
+html {
+    font-size: var(--base-font-size);
 }
 
 html, body {
@@ -55,25 +97,26 @@ html, body {
 
 header {
     width: 100%;
-    height: 78px;
+    height: auto;
+    padding: var(--spacing-sm);
     background-color: var(--bg-tertiary);
     border-bottom: 1px solid var(--border);
     display: flex;
     align-items: center;
     justify-content: space-between;
-    padding: 0 20px;
-    gap: 12px;
+    gap: var(--spacing-xs);
+    flex-wrap: wrap;
 }
 
 header img {
-    height: 90%;
+    height: 2.5rem;
     width: auto;
     margin-right: auto;
 }
 
 header svg {
-    width: 38px;
-    height: 38px;
+    width: clamp(1.5rem, 5vw, 2.5rem);
+    height: clamp(1.5rem, 5vw, 2.5rem);
     fill: var(--theme-button);
     cursor: pointer;
 }
@@ -87,6 +130,7 @@ header svg {
     border: none;
     background: none;
     cursor: pointer;
+    padding: var(--spacing-xs);
 }
 
 #theme-toggle:active,
@@ -101,13 +145,13 @@ header svg {
 
 .menu-dropdown {
     position: absolute;
-    top: calc(100% - 8px);
+    top: calc(100% + var(--spacing-xs));
     right: 0;
     background: var(--bg-secondary);
     border: 1px solid var(--border);
-    border-radius: 8px;
-    padding: 8px;
-    min-width: 180px;
+    border-radius: 0.5rem;
+    padding: var(--spacing-xs);
+    min-width: 11.25rem;
     display: flex;
     flex-direction: column;
     align-items: center;
@@ -115,8 +159,9 @@ header svg {
 
     opacity: 0;
     visibility: hidden;
-    transform: translateY(-8px);
+    transform: translateY(-0.5rem);
     transition: all ease 0.2s;
+    z-index: 100;
 }
 
 .menu-dropdown.open {
@@ -127,11 +172,15 @@ header svg {
 
 .menu-dropdown a {
     display: block;
-    padding: 10px 12px;
-    border-radius: 6px;
+    padding: var(--spacing-sm);
+    border-radius: 0.375rem;
     text-decoration: none;
     color: var(--fg-primary);
     font-family: var(--footer);
+    font-size: clamp(0.75rem, 2vw, 1rem);
+    width: 100%;
+    text-align: center;
+    transition: background ease 0.2s;
 }
 
 .menu-dropdown a:hover {
@@ -145,6 +194,7 @@ main {
     flex-direction: column;
     box-sizing: border-box;
     padding: 35px;
+    background-color: var(--bg-primary);
 }
 
 /* CARDS */
@@ -358,4 +408,97 @@ footer {
     color: black;
     text-decoration: underline;
     font-size: 14px;
+}
+
+@media (max-width: 768px) {
+
+    /* MAIN */
+    main {
+        padding: 16px;
+    }
+
+    /* CARDS */
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(2, 1fr);
+        gap: 8px;
+        padding: 8px;
+    }
+
+    .card-round-time h1,
+    .card-prep-time h1,
+    .card-rest-time h1,
+    .card-total-rounds h1 {
+        font-size: 18px;
+        margin-bottom: 6px;
+        text-align: center;
+    }
+
+    .card-round-time time,
+    .card-prep-time time,
+    .card-rest-time time,
+    .card-total-rounds p {
+        font-size: 48px;
+    }
+
+    /* BOTTOM GRID */
+    .bottom-grid {
+        flex-direction: column;
+    }
+
+    .left-grid {
+        width: 100%;
+    }
+
+    /* INPUTS */
+    .input-grid {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 16px;
+        gap: 12px;
+    }
+
+    .input-group label {
+        font-size: 14px;
+        text-align: center;
+    }
+
+    .input-group input {
+        font-size: 16px;
+        padding: 8px;
+    }
+
+    /* START BUTTON */
+    .button-grid {
+        width: 100%;
+        padding: 16px;
+    }
+
+    #start-button {
+        width: 100%;
+        height: 80px;
+        font-size: 20px;
+    }
+
+    /* PRESETS */
+    .preset-grid {
+        padding: 16px;
+        gap: 8px;
+    }
+
+    button {
+        height: 60px;
+        font-size: 14px;
+    }
+
+    /* FOOTER */
+    footer {
+        flex-direction: column;
+        gap: 16px;
+        text-align: center;
+        padding: 20px;
+    }
+
+    .footer-brand img {
+        height: 40px;
+    }
 }
