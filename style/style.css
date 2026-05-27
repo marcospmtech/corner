@@ -249,6 +249,11 @@ main {
     font-size: 96px;
 }
 
+.card-active {
+    border: 2px solid #C8102E;
+    box-shadow: 0 0 12px rgba(200, 16, 46, 0.4);
+}
+
 /* INPUTS */
 
 .bottom-grid {
@@ -336,36 +341,38 @@ button:active {
     transform: scale(0.96);
 }
 
-/* START BUTTON */
+/* ACTION BUTTON */
 
 .button-grid {
     display: flex;
     align-items: center;
     justify-content: center;
+    flex-direction: column;
     width: 50%;
     height: auto;
+    gap: 20px;
 }
 
-#start-button {
+.action-button {
     padding: 12px 40px;
     background: var(--bg-start-button);
     color: #FFFFFF;
     border: 1px solid var(--border);
     border-radius: 6px;
     font-family: var(--text);
-    font-size: 18px;
+    font-size: 34px;
     cursor: pointer;
-    height: 150px;
+    height: 100px;
     width: 500px;
     transition: all ease 0.2s;
 }
 
-#start-button:hover {
+.action-button:hover {
     background: var(--bg-start-button-hover);
     box-shadow: var(--shadow);
 }
 
-#start-button:active {
+.action-button:active {
     transform: scale(0.96);
 }
 
@@ -473,7 +480,7 @@ footer {
         padding: 16px;
     }
 
-    #start-button {
+    .action-button {
         width: 100%;
         height: 80px;
         font-size: 20px;

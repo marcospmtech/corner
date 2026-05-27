@@ -66,22 +66,22 @@
 
         <main>
             <div class="card-grid">
-                <div class="card-prep-time">
+                <div class="card-prep-time" id="card-prep-time">
                     <h1>TEMPO DE PREPARAÇÃO</h1>
                     <time id="prep-time">00:00</time>
                 </div>
 
-                <div class="card-round-time">
+                <div class="card-round-time" id="card-round-time">
                     <h1>TEMPO POR RODADA</h1>
                     <time id="round-time">00:00</time>
                 </div>
 
-                <div class="card-rest-time">
+                <div class="card-rest-time" id="card-rest-time">
                     <h1>TEMPO DE DESCANSO</h1>
                     <time id="rest-time">00:00</time>
                 </div>
 
-                <div class="card-total-rounds">
+                <div class="card-total-rounds" id="card-total-rounds">
                     <h1>TOTAL DE RODADAS</h1>
                     <p id="total-rounds">0</p>
                 </div>
@@ -124,7 +124,9 @@
 
 
                 <div class="button-grid">
-                    <button id="start-button">Iniciar Treino</button>
+                    <button class="action-button" id="start-button">Iniciar treino</button>
+                    <button class="action-button" id="stop-button">Parar treino</button>
+                    <button class="action-button" id="pause-button">Pausar treino</button>
                 </div>
             </div>
         </main>
