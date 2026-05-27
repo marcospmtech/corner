@@ -6,8 +6,17 @@
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Corner - Boxe Timer</title>
 
+        <link rel="manifest" href="manifest.json">
+        <meta name="theme-color" content="#C8102E">
+
         <link rel="stylesheet" href="style/style.css">
         <link rel="shortcut icon" href="assets/logo/icon_black.png" type="image/x-icon">
+
+        <script>
+            if ('serviceWorker' in navigator) {
+                navigator.serviceWorker.register('/service-worker.js')
+            }
+        </script>
     </head>
 
     <body>
