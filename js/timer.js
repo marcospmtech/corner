@@ -1,3 +1,7 @@
+if (navigator.audioSession) {
+  navigator.audioSession.type = 'ambient'
+}
+
 let wakeLock = null;
 
 async function enableWakeLock() {
